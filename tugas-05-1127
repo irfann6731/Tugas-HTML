@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Layout</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f2f2f2;
+    }
+
+    .container {
+        width: 90%;
+        margin: auto;
+    }
+
+    .box {
+        text-align: center;
+        padding: 15px;
+        margin: 5px 0;
+        border: 2px solid #5a7fa3;
+    }
+
+    .nav1 {
+        background: #c49a00;
+    }
+
+    .nav2 {
+        background: #5b8dbd;
+    }
+
+    .slider {
+        background: #e9782d;
+        height: 150px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .main {
+        display: flex;
+        gap: 10px;
+    }
+
+    .left {
+        width: 65%;
+    }
+
+    .right {
+        width: 35%;
+    }
+
+    .content {
+        background: #e9c564;
+        height: 150px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 10px;
+    }
+
+    .sidebar {
+        background: #9cbc7a;
+        height: 230px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 10px;
+    }
+
+    .footer1 {
+        background: #c45a0a;
+        height: 100px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .footer2 {
+        background: #6b2f0a;
+        color: white;
+        padding: 10px;
+        text-align: center;
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <div class="box nav1">Navigasi 1</div>
+    <div class="box nav2">Navigasi 2</div>
+
+    <div class="box slider">Slider</div>
+
+    <div class="main">
+        <div class="left">
+            <div class="content">Content 1</div>
+            <div class="content">Content 2</div>
+            <div class="content">Content 3</div>
+        </div>
+
+        <div class="right">
+            <div class="sidebar">Sidebar 1</div>
+            <div class="sidebar">Sidebar 2</div>
+        </div>
+    </div>
+
+    <div class="box footer1">Footer 1</div>
+    <div class="footer2">Footer 2</div>
+</div>
+
+</body>
+</html>
