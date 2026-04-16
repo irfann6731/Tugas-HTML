@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Daftar Amikom</title>
+</head>
+<body style="margin:0; font-family: Arial, sans-serif; background:#f2f2f2;">
+
+<table width="100%" height="100vh">
+<tr>
+    <!-- KIRI -->
+    <td width="50%" align="center">
+        <img src="https://i.imgur.com/sy4OH48.png" width="350">
+    </td>
+<br> <br>
+    <!-- KANAN -->
+    <td width="50%" align="center">
+
+        <!-- FORM -->
+        <form action="#" method="post">
+
+        <table width="350" cellpadding="10" style="background:#f7f7f7; border-radius:10px;">
+            
+            <tr>
+                <td align="center" style="font-size:22px; color:#2a8dbf; font-weight:bold;">
+                    Daftar di Amikom
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <input type="text" name="nama" placeholder="Nama lengkap" required
+                    style="width:100%; padding:12px; border-radius:8px; border:none; background:#eaeaea;">
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <input type="text" name="email" placeholder="Email/nomor HP" required
+                    style="width:100%; padding:12px; border-radius:8px; border:none; background:#eaeaea;">
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <input type="password" name="password" placeholder="Kata sandi" required
+                    style="width:100%; padding:12px; border-radius:8px; border:none; background:#eaeaea;">
+                </td>
+            </tr>
+
+            <tr>
+                <td style="font-size:12px;">
+                    <input type="checkbox" name="setuju" required> 
+                    Dengan mencentang ini, kamu menyetujui 
+                    <a href="https://amikom.ac.id" target="_blank">Syarat & Ketentuan</a> kami.
+                </td>
+            </tr>
+
+            <tr>
+                <td align="center">
+                    <button type="submit" style="padding:10px 30px; border:none; border-radius:10px; background:#ddd;">
+                        Daftar
+                    </button>
+                </td>
+            </tr>
+
+        </table>
+
+        </form>
+
+        <br>
+
+        <!-- SOCIAL LOGIN -->
+        <table cellpadding="5">
+            <tr>
+                <td>
+                    <button style="background:#3b5998; color:white; padding:10px 15px; border:none; border-radius:8px;">
+                        <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" width="16" style="vertical-align:middle;">
+                        Facebook
+                    </button>
+                </td>
+                <td>
+                    <button style="background:#eee; padding:10px 15px; border:none; border-radius:8px;">
+                        <img src="https://cdn-icons-png.flaticon.com/512/281/281764.png" width="16" style="vertical-align:middle;">
+                        Google
+                    </button>
+                </td>
+            </tr>
+        </table>
+
+        <p style="font-size:12px;">
+            Sudah terdaftar? 
+            <a href="https://mhs.amikom.ac.id" target="_blank">Masuk</a>
+        </p>
+
+    </td>
+</tr>
+</table>
+
+</body>
+</html>
