@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register</title>
+</head>
+<body style="margin:0; font-family: Arial, sans-serif; background:#000;">
+
+<table width="100%" height="100vh">
+<tr>
+<td align="center">
+
+    <!-- TITLE -->
+    <table>
+        <tr>
+            <td align="center" style="font-size:40px; color:#9aa3aa; padding:20px;">
+                Register
+            </td>
+        </tr>
+    </table>
+
+    <!-- FORM -->
+    <form>
+    <table width="500" cellpadding="15" style="background:#1a1a1a; border-radius:10px;">
+
+        <!-- NAMA -->
+        <tr>
+            <td>
+                <table width="100%">
+                    <tr>
+                        <td>
+                            <input type="text" placeholder="Firstname"
+                            style="width:80%; padding:10px; background:#333; border:none; color:white;">
+                        </td>
+                        <td>
+                            <input type="text" placeholder="Middlename"
+                            style="width:80%; padding:10px; background:#333; border:none; color:white;">
+                        </td>
+                        <td>
+                            <input type="text" placeholder="Lastname"
+                            style="width:80%; padding:10px; background:#333; border:none; color:white;">
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+
+        <!-- USERNAME -->
+        <tr>
+            <td align="center">
+                <input type="text" placeholder="Username [alphanumeric min 6 chars]"
+                style="width:90%; padding:12px; background:#333; border:none; color:white;">
+            </td>
+        </tr>
+
+        <!-- EMAIL -->
+        <tr>
+            <td align="center">
+                <input type="text" placeholder="Email"
+                style="width:90%; padding:12px; background:#333; border:none; color:white;">
+            </td>
+        </tr>
+
+        <!-- BUTTON -->
+        <tr>
+            <td align="center">
+                <button type="submit"
+                style="width:90%; padding:12px; background:#2f5fa7; color:white; border:none; letter-spacing:3px;">
+                    SIGNUP
+                </button>
+            </td>
+        </tr>
+
+        <!-- TEXT -->
+        <tr>
+            <td align="center" style="color:#aaa; font-size:14px;">
+                Have already an account? Login Now!<br>
+                Forgot your password? Click Here!
+            </td>
+        </tr>
+
+    </table>
+    </form>
+
+</td>
+</tr>
+</table>
+
+</body>
+</html>
